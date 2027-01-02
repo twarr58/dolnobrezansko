@@ -1,0 +1,234 @@
+{
+ "Dolní Břežany": {
+  "cfg": {
+   "url": "https://www.dolnibrezany.cz/kalendar-udalosti",
+   "fmt": "vismo"
+  },
+  "checked": "2027-01-02T11:29:24+00:00",
+  "events": [
+   {
+    "t": "Ples SDH Dolní Břežany",
+    "d": "2027-01-30",
+    "time": "20:00",
+    "url": "https://www.dolnibrezany.cz/ples-sdh-dolni-brezany-3"
+   }
+  ],
+  "ok": true,
+  "v": 3
+ },
+ "Vrané nad Vltavou": {
+  "cfg": {
+   "url": "https://vranenadvltavou.cz/udalosti/",
+   "fmt": "article"
+  },
+  "checked": "2027-01-02T11:29:24+00:00",
+  "events": [
+   {
+    "t": "Tříkrálový koncert - kostel sv. Jiří",
+    "d": "2027-01-11",
+    "place": "ZUŠ Vrané nad Vltavou",
+    "url": "https://vranenadvltavou.cz/udalosti/trikralovy-koncert-kostel-sv-jiri/"
+   },
+   {
+    "t": "Koncert bicích nástrojů - sál ZUŠ Vrané",
+    "d": "2027-01-19",
+    "place": "ZUŠ Vrané nad Vltavou",
+    "url": "https://vranenadvltavou.cz/udalosti/koncert-bicich-nastroju-sal-zus-vrane/"
+   },
+   {
+    "t": "Masopust",
+    "d": "2027-02-06",
+    "place": "Obec Vrané nad Vltavou",
+    "url": "https://vranenadvltavou.cz/udalosti/masopust/"
+   }
+  ],
+  "ok": true,
+  "v": 3
+ },
+ "Psáry": {
+  "cfg": {
+   "url": "https://psary.cz/blizke-udalosti/",
+   "fmt": "linklist",
+   "match": "psary\\.cz/udalosti/[a-z0-9-]+"
+  },
+  "checked": "2027-01-02T11:29:24+00:00",
+  "events": [
+   {
+    "t": "Čtení dětem s tvořivou dílničkou",
+    "d": "2027-01-15",
+    "time": "17:00",
+    "place": "Knihovna",
+    "url": "https://psary.cz/udalosti/cteni-detem-s-tvorivou-dilnickou-4/"
+   },
+   {
+    "t": "ARTE relaxační malování pro děti",
+    "d": "2027-01-22",
+    "time": "13:00",
+    "place": "Knihovna",
+    "url": "https://psary.cz/udalosti/arte-pro-deti-3/"
+   },
+   {
+    "t": "Knihovníček pro nejmenší",
+    "d": "2027-02-04",
+    "time": "10:00",
+    "place": "Knihovna",
+    "url": "https://psary.cz/udalosti/knihovnicek-pro-nejmensi-3/"
+   },
+   {
+    "t": "Zvukové lázně a relaxační malování pro dospělé",
+    "d": "2027-02-10",
+    "time": "17:00",
+    "place": "Knihovna",
+    "url": "https://psary.cz/udalosti/zvukove-lazne-a-relaxacni-malovani-pro-dospele/"
+   },
+   {
+    "t": "Masopust Psáry",
+    "d": "2027-02-13",
+    "time": "12:00",
+    "place": "u hasičské zbrojnice Psáry",
+    "url": "https://psary.cz/udalosti/masopust-psary-2/"
+   },
+   {
+    "t": "ÚNIKOVÁ HRA & beseda se spisovatelkou Petrou Martiškovou",
+    "d": "2027-02-22",
+    "time": "17:00",
+    "place": "Knihovna",
+    "url": "https://psary.cz/udalosti/unikova-hra-beseda-se-spisovatelkou-petrou-martiskovou/"
+   },
+   {
+    "t": "SLADKÝ SVĚT ČOKOLÁDY - nejen povídání pro děti",
+    "d": "2027-02-28",
+    "time": "15:00",
+    "place": "Knihovna",
+    "url": "https://psary.cz/udalosti/sladky-svet-cokolady-nejen-povidani-pro-deti/"
+   },
+   {
+    "t": "JAK STÁRNOUT S GRÁCIÍ beseda s Věrou Keilovou",
+    "d": "2027-03-01",
+    "time": "17:00",
+    "place": "Knihovna",
+    "url": "https://psary.cz/udalosti/jak-starnout-s-gracii-beseda-s-verou-keilovou/"
+   }
+  ],
+  "ok": true,
+  "v": 3
+ },
+ "Libeř": {
+  "cfg": {
+   "url": "https://www.liber.cz/kalendar-udalosti",
+   "fmt": "vismo"
+  },
+  "checked": "2027-01-02T11:29:24+00:00",
+  "events": [],
+  "ok": true,
+  "v": 3
+ },
+ "Ohrobec": {
+  "cfg": {
+   "url": "https://www.ohrobec.cz/volny-cas/udalosti",
+   "fmt": "rdc"
+  },
+  "checked": "2027-01-02T11:29:24+00:00",
+  "events": [],
+  "ok": true,
+  "v": 3
+ },
+ "Vestec": {
+  "cfg": {
+   "url": "https://vestec.cz/udalosti/",
+   "fmt": "linklist",
+   "match": "vestec\\.cz/events/",
+   "browser": true
+  },
+  "checked": "2027-01-02T11:29:24+00:00",
+  "events": [
+   {
+    "t": "Zasedání zastupitelstva obce",
+    "d": "2027-01-20",
+    "url": "https://vestec.cz/events/zasedani-zastupitelstva-obce-13/"
+   },
+   {
+    "t": "Masopust",
+    "d": "2027-02-06",
+    "url": "https://vestec.cz/events/masopust-5/"
+   }
+  ],
+  "ok": true,
+  "v": 3
+ },
+ "Jesenice": {
+  "cfg": {
+   "url": "https://www.mujesenice.cz/vismo/kalendar-akci.asp?kdy=6",
+   "fmt": "linklist",
+   "range_url": "https://www.mujesenice.cz/vismo/kalendar-akci.asp?hledani=1&id_org=5861&kdy=-1&datum_od={od}&datum_do={do}",
+   "match": "/a-\\d+$"
+  },
+  "checked": "2027-01-02T11:29:24+00:00",
+  "events": [],
+  "ok": true,
+  "v": 3
+ },
+ "Zvole": {
+  "cfg": {
+   "url": "https://www.zvole.info/aktualne/polyfunkcni-dum/zpravy-z-polydomu/",
+   "fmt": "posts",
+   "match": "/zpravy-z-polydomu/[^/]+\\.html",
+   "place": "Polyfunkční dům Zvole"
+  },
+  "checked": "2027-01-02T11:29:24+00:00",
+  "events": [
+   {
+    "t": "Koncert skupiny BÁRKA a host Saša Niklíčková. Violoncello a harfa ve folkové hudbě",
+    "d": "2027-02-10",
+    "place": "Polyfunkční dům Zvole",
+    "url": "https://www.zvole.info/aktualne/polyfunkcni-dum/zpravy-z-polydomu/102-koncert-skupiny-barka-a-host-sasa-niklickova-violoncello-a-harfa-ve-folkove-hudbe-2681cs.html"
+   }
+  ],
+  "ok": true,
+  "v": 3
+ },
+ "Zlatníky-Hodkovice": {
+  "cfg": {
+   "url": "https://zlatniky-hodkovice.cz/event-calendar",
+   "fmt": "munipolis"
+  },
+  "checked": "2027-01-02T11:29:24+00:00",
+  "events": [],
+  "ok": true,
+  "v": 3
+ },
+ "Březová-Oleško": {
+  "cfg": {
+   "url": "https://www.brezova-olesko.cz/ap/p1=4188",
+   "fmt": "linklist",
+   "range_url": "https://www.brezova-olesko.cz/vismo/kalendar-akci.asp?hledani=1&id_org=19402&kdy=-1&datum_od={od}&datum_do={do}",
+   "match": "/a-\\d+(/p1=\\d+)?$"
+  },
+  "checked": "2027-01-02T11:29:24+00:00",
+  "events": [],
+  "ok": true,
+  "v": 3
+ },
+ "_seen": {
+  "Psáry|https://psary.cz/udalosti/silvestrovsky-pochod-2/|2026-12-31": "",
+  "Jesenice|https://www.mujesenice.cz/silvestrovska%2Dtancirna/a-1695|2026-12-29": "",
+  "Vestec|https://vestec.cz/events/zasedani-zastupitelstva-obce-13/|2027-01-20": "2026-11-21T09:49:05+00:00",
+  "Jesenice|https://www.mujesenice.cz/silvestrovska%2Dtancirna/a-1715|2026-12-29": "2026-11-24T17:42:39+00:00",
+  "Vrané nad Vltavou|https://vranenadvltavou.cz/udalosti/masopust/|2027-02-06": "2026-12-08T07:42:05+00:00",
+  "Vestec|https://vestec.cz/events/masopust-5/|2027-02-06": "2026-12-08T07:42:05+00:00",
+  "Psáry|https://psary.cz/udalosti/cteni-detem-s-tvorivou-dilnickou-4/|2027-01-15": "2026-12-08T20:24:54+00:00",
+  "Psáry|https://psary.cz/udalosti/arte-pro-deti-3/|2027-01-22": "2026-12-08T20:24:54+00:00",
+  "Psáry|https://psary.cz/udalosti/knihovnicek-pro-nejmensi-3/|2027-02-04": "2026-12-09T20:55:39+00:00",
+  "Vrané nad Vltavou|https://vranenadvltavou.cz/udalosti/trikralovy-koncert-kostel-sv-jiri/|2027-01-11": "2026-12-11T03:25:47+00:00",
+  "Vrané nad Vltavou|https://vranenadvltavou.cz/udalosti/koncert-bicich-nastroju-sal-zus-vrane/|2027-01-19": "2026-12-11T03:25:47+00:00",
+  "Zvole|https://www.zvole.info/aktualne/polyfunkcni-dum/zpravy-z-polydomu/102-koncert-skupiny-barka-a-host-sasa-niklickova-violoncello-a-harfa-ve-folkove-hudbe-2681cs.html|2027-02-10": "2026-12-12T11:04:22+00:00",
+  "Psáry|https://psary.cz/udalosti/zvukove-lazne-a-relaxacni-malovani-pro-dospele/|2027-02-10": "2026-12-12T11:04:22+00:00",
+  "Dolní Břežany|https://www.dolnibrezany.cz/ples-sdh-dolni-brezany-3|2027-01-30": "2026-12-13T02:53:10+00:00",
+  "Psáry|https://psary.cz/udalosti/masopust-psary-2/|2027-02-13": "2026-12-21T17:55:19+00:00",
+  "Psáry|https://psary.cz/udalosti/unikova-hra-beseda-se-spisovatelkou-petrou-martiskovou/|2027-02-22": "2026-12-24T02:37:32+00:00",
+  "Psáry|https://psary.cz/udalosti/sladky-svet-cokolady-nejen-povidani-pro-deti/|2027-02-28": "2026-12-30T06:21:37+00:00",
+  "Vestec|https://vestec.cz/events/silvestr-s-rybari-u-rybnika/|2026-12-31": "2026-12-30T15:07:24+00:00",
+  "Vestec|https://vestec.cz/events/silvestr-v-komunitni-zahrade/|2026-12-31": "2026-12-30T15:07:24+00:00",
+  "Psáry|https://psary.cz/udalosti/jak-starnout-s-gracii-beseda-s-verou-keilovou/|2027-03-01": "2026-12-31T10:52:05+00:00"
+ }
+}
